@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '互联网正在失去个性', link: '/translations/web-personality/' },
           { text: '创造者的品味', link: '/translations/taste/' },
           { text: '做生意如何改变你的思维', link: '/translations/business-psychology/' },
           { text: '能力圈：守住自己的边界', link: '/translations/circle-of-competence/' },
