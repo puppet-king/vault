@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '让链路追踪发挥更大价值', link: '/translations/tracing-analytics/' },
           { text: '你大概可以多收点钱', link: '/translations/you-can-probably-stand-to-charge-more/' },
           { text: '越快的 AI，越需要慢思考', link: '/translations/ma/' },
           { text: '切斯特顿的栅栏', link: '/translations/chestertons-fence/' },
