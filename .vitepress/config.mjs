@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '程序员关于姓名的错误假设', link: '/translations/falsehoods-programmers-believe-about-names/' },
           { text: '把测试写成数据', link: '/translations/tests-as-data/' },
           { text: '互联网正在失去个性', link: '/translations/web-personality/' },
           { text: '创造者的品味', link: '/translations/taste/' },
