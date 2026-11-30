@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '越快的 AI，越需要慢思考', link: '/translations/ma/' },
           { text: '切斯特顿的栅栏', link: '/translations/chestertons-fence/' },
           { text: '如何写出有用的文章', link: '/translations/useful/' },
           { text: '对其他一切说“不”', link: '/translations/no2/' },
