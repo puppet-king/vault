@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '把测试写成数据', link: '/translations/tests-as-data/' },
           { text: '互联网正在失去个性', link: '/translations/web-personality/' },
           { text: '创造者的品味', link: '/translations/taste/' },
           { text: '做生意如何改变你的思维', link: '/translations/business-psychology/' },
