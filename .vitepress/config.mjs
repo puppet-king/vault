@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '做生意如何改变你的思维', link: '/translations/business-psychology/' },
           { text: '能力圈：守住自己的边界', link: '/translations/circle-of-competence/' },
           { text: '我是个很慢的思考者', link: '/translations/slow/' },
           { text: '让链路追踪发挥更大价值', link: '/translations/tracing-analytics/' },
