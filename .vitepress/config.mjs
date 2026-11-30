@@ -198,6 +198,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '能力圈：守住自己的边界', link: '/translations/circle-of-competence/' },
           { text: '我是个很慢的思考者', link: '/translations/slow/' },
           { text: '让链路追踪发挥更大价值', link: '/translations/tracing-analytics/' },
           { text: '你大概可以多收点钱', link: '/translations/you-can-probably-stand-to-charge-more/' },

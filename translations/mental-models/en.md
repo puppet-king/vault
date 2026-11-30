@@ -59,7 +59,7 @@ In many areas of life, we are offered maps by other people. We are reliant on th
 
 Ultimately, the map/territory distinction invites us to engage with the world as it is, not just as we imagine it. And remember, when you don’t make the map, choose your cartographer wisely.
 
-### [Circle of Competence](https://fs.blog/circle-of-competence/)
+### [Circle of Competence](/translations/circle-of-competence/)
 The first rule of competition is that you are more likely to win if you play where you have an advantage. Playing to your advantage requires a firm understanding of what you know and don’t know. 
 
 Your circle of competence is your personal sphere of expertise, where your knowledge and skills are concentrated. It’s the domain where you have a deep understanding, where your judgments are reliable, and your decisions are sound. 
