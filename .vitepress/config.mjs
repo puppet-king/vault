@@ -173,7 +173,17 @@ export default defineConfig({
       };
 
       md.core.ruler.after('inline', 'mark_highlight', state => {
-        for (const token of state.tokens) {
+        let quoteDepth = 0;
+        for (let i = 0; i < state.tokens.length; i++) {
+          const token = state.tokens[i];
+          if (token.type === 'blockquote_open') { quoteDepth++; continue; }
+          if (token.type === 'blockquote_close') { quoteDepth = Math.max(0, quoteDepth - 1); continue; }
+          if (quoteDepth > 0 && token.type === 'paragraph_open') {
+            const next = state.tokens[i + 1];
+            if (next && next.type === 'inline' && /^——/.test(next.content.trim())) {
+              token.attrJoin('class', 'vp-quote-author');
+            }
+          }
           if (token.type !== 'inline' || !token.children) continue;
           applyPairTag(token.children, '==', '<mark class="vp-mark">', '</mark>');
           applyPairTag(token.children, '**', '<strong>', '</strong>');
@@ -190,6 +200,7 @@ export default defineConfig({
       {
         text: '随笔',
         items: [
+          { text: '我认为养成好习惯的一种方式', link: '/posts/joyful-learning/' },
           { text: '为什么技术总爱走回头路', link: '/posts/vdom-and-vapor-mode/' },
           { text: '如何写好一个提示词', link: '/posts/how-to-write-prompts/' },
           { text: 'CSS 动画缓动曲线指南', link: '/posts/css-easing/' }
