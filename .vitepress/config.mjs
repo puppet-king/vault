@@ -209,6 +209,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '目标塑造的是当下，不是未来', link: '/translations/goals/' },
           { text: '我默认自己低于平均水平', link: '/translations/below-average/' },
           { text: '放松一点，结果一样', link: '/translations/relax/' },
           { text: '程序员关于姓名的错误假设', link: '/translations/falsehoods-programmers-believe-about-names/' },
