@@ -2,6 +2,8 @@
 
 > [返回中文译版](./index.md) · Source: [https://paulgraham.com/early.html](https://paulgraham.com/early.html)
 
+![Early Work](/images/early/cover.webp)
+
 October 2020
 
 One of the biggest things holding people back from doing great work is the fear of making something lame. And this fear is not an irrational one. Many great projects go through a stage early on where they don't seem very impressive, even to their creators. You have to push through this stage to reach the great work that lies beyond. But many people don't. Most people don't even reach the stage of making something they're embarrassed by, let alone continue past it. They're too frightened even to start.
@@ -31,8 +33,6 @@ But even if Silicon Valley's encouraging attitude is rooted in self-interest, it
 Maybe Silicon Valley is too optimistic. Maybe it's too easily fooled by impostors. Many less optimistic journalists want to believe that. But the lists of impostors they cite are suspiciously short, and plagued with asterisks. [[2]](#f2n) If you use revenue as the test, Silicon Valley's optimism seems better tuned than the rest of the world's. And because it works, it will spread.
 
 There's a lot more to new ideas than new startup ideas, of course. The fear of making something lame holds people back in every field. But Silicon Valley shows how quickly customs can evolve to support new ideas. And that in turn proves that dismissing new ideas is not so deeply rooted in human nature that it can't be unlearnt.
-
-![Early Work Infographic](/images/early/early.webp)
 
 ---
 
