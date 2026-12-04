@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '为什么值得提升效率与执行速度', link: '/translations/productivity-velocity/' },
           { text: '谈薪指南：赚得更多，也更受重视', link: '/translations/salary-negotiation/' },
           { text: '目标塑造的是当下，不是未来', link: '/translations/goals/' },
           { text: '我默认自己低于平均水平', link: '/translations/below-average/' },
