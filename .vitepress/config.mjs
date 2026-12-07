@@ -210,6 +210,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '用户讨厌 MVP，不如做一个 SLC 产品', link: '/translations/slc/' },
+          { text: '为什么生活无法更简单', link: '/translations/why-life-cant-be-simpler/' },
           { text: '在日本做生意', link: '/translations/doing-business-in-japan/' },
           { text: '复杂性偏误：为什么我们偏爱复杂', link: '/translations/complexity-bias/' },
           { text: '为什么值得提升效率与执行速度', link: '/translations/productivity-velocity/' },
