@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '1% 法则：少数人为何拿走大部分回报', link: '/translations/the-1-percent-rule/' },
           { text: '用户讨厌 MVP，不如做一个 SLC 产品', link: '/translations/slc/' },
           { text: '为什么生活无法更简单', link: '/translations/why-life-cant-be-simpler/' },
           { text: '在日本做生意', link: '/translations/doing-business-in-japan/' },
