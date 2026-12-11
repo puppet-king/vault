@@ -210,6 +210,9 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '要富还是要当王：我为什么卖掉公司', link: '/translations/rich-vs-king-sold-company/' },
+          { text: '金发姑娘法则：保持长久动力的秘诀', link: '/translations/goldilocks-rule/' },
+          { text: '可得性偏误：脑海最先蹦出的陷阱', link: '/translations/availability-bias/' },
           { text: '从繁杂中筛出关键：爱因斯坦的化繁为简', link: '/translations/albert-einstein-simplicity/' },
           { text: '1% 法则：少数人为何拿走大部分回报', link: '/translations/the-1-percent-rule/' },
           { text: '用户讨厌 MVP，不如做一个 SLC 产品', link: '/translations/slc/' },
