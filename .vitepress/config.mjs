@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '协作的演进弧线：从 Slack 到 Figma', link: '/translations/the-arc-of-collaboration/' },
           { text: '如何获得动力：“先做点什么”原则', link: '/translations/how-to-get-motivated/' },
           { text: '先堆量，再谈刻意练习', link: '/translations/practice/' },
           { text: '幸存者偏差：被遗忘的失败者', link: '/translations/survivorship-bias/' },
