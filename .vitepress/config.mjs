@@ -210,6 +210,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: 'Figma 为何能赢', link: '/translations/why-figma-wins/' },
+          { text: '公开学习：最快的成长方式', link: '/translations/learn-in-public/' },
           { text: '永无止境的当下', link: '/translations/never-ending-now/' },
           { text: '别爬错了山', link: '/translations/climbing-the-wrong-hill/' },
           { text: '协作的演进弧线：从 Slack 到 Figma', link: '/translations/the-arc-of-collaboration/' },
