@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '先堆量，再谈刻意练习', link: '/translations/practice/' },
           { text: '幸存者偏差：被遗忘的失败者', link: '/translations/survivorship-bias/' },
           { text: '要钱还是要权：我为什么卖掉公司', link: '/translations/rich-vs-king-sold-company/' },
           { text: '金发姑娘法则：保持长久动力的秘诀', link: '/translations/goldilocks-rule/' },
