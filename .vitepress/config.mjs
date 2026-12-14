@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '2025 年的稀缺与丰裕', link: '/translations/scarcity-and-abundance-in-2025/' },
           { text: 'Figma 为何能赢', link: '/translations/why-figma-wins/' },
           { text: '公开学习：最快的成长方式', link: '/translations/learn-in-public/' },
           { text: '永无止境的当下', link: '/translations/never-ending-now/' },
