@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '为什么要记一本“札记本”', link: '/translations/commonplace-book/' },
           { text: '快软件，就是好软件', link: '/translations/fast-software/' },
           { text: '2025 年的稀缺与丰裕', link: '/translations/scarcity-and-abundance-in-2025/' },
           { text: 'Figma 为何能赢', link: '/translations/why-figma-wins/' },
