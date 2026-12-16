@@ -200,6 +200,7 @@ export default defineConfig({
       {
         text: '随笔',
         items: [
+          { text: '搜索这件事，是怎么学会读心术的', link: '/posts/evolution-of-search/' },
           { text: '文件命名指南', link: '/posts/file-naming-guide/' },
           { text: '我认为养成好习惯的一种方式', link: '/posts/joyful-learning/' },
           { text: '为什么技术总爱走回头路', link: '/posts/vdom-and-vapor-mode/' },
