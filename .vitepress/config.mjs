@@ -210,6 +210,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '高效认知负荷：用好你的工作记忆', link: '/translations/productive-cognitive-load/' },
           { text: '来自地狱的反馈循环', link: '/translations/feedback-loop-from-hell/' },
           { text: '为什么要记一本“札记本”', link: '/translations/commonplace-book/' },
           { text: '快软件，就是好软件', link: '/translations/fast-software/' },
