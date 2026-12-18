@@ -211,6 +211,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '熵增定律：生活为何越来越复杂', link: '/translations/entropy/' },
+          { text: '基本归因错误：为何难测人心', link: '/translations/fundamental-attribution-error/' },
           { text: '我怎么用 AI：我的大模型实习生', link: '/translations/how-i-ai/' },
           { text: '高效认知负荷：用好你的工作记忆', link: '/translations/productive-cognitive-load/' },
           { text: '来自地狱的反馈循环', link: '/translations/feedback-loop-from-hell/' },
