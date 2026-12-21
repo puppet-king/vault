@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '你的生活方式，早就被设计好了', link: '/translations/your-lifestyle-has-already-been-designed/' },
           { text: '熵增定律：生活为何越来越复杂', link: '/translations/entropy/' },
           { text: '基本归因错误：为何难测人心', link: '/translations/fundamental-attribution-error/' },
           { text: '我怎么用 AI：我的大模型实习生', link: '/translations/how-i-ai/' },
