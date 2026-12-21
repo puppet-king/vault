@@ -211,6 +211,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '只要产品足够伟大，就不必面面俱到', link: '/translations/great-not-good/' },
+          { text: '恐惧设定：我每月必做的最有价值练习', link: '/translations/fear-setting/' },
           { text: '六边形网格完全指南', link: '/translations/hexagons/' },
           { text: '你的生活方式，早就被设计好了', link: '/translations/your-lifestyle-has-already-been-designed/' },
           { text: '熵增定律：生活为何越来越复杂', link: '/translations/entropy/' },
