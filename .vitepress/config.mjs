@@ -211,6 +211,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: 'CSS Flexbox 交互式指南', link: '/translations/interactive-guide-to-flexbox/' },
+          { text: '如何取得非凡成功', link: '/translations/how-to-be-successful/' },
           { text: '只要产品足够伟大，就不必面面俱到', link: '/translations/great-not-good/' },
           { text: '恐惧设定：我每月必做的最有价值练习', link: '/translations/fear-setting/' },
           { text: '六边形网格完全指南', link: '/translations/hexagons/' },
