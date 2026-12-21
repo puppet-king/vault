@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '六边形网格完全指南', link: '/translations/hexagons/' },
           { text: '你的生活方式，早就被设计好了', link: '/translations/your-lifestyle-has-already-been-designed/' },
           { text: '熵增定律：生活为何越来越复杂', link: '/translations/entropy/' },
           { text: '基本归因错误：为何难测人心', link: '/translations/fundamental-attribution-error/' },
