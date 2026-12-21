@@ -5,7 +5,7 @@ category: 译文
 tags:
   - PaulBuchheit
   - English
-description: Original English text of Paul Buchheit's essay "If your product is Great, it doesn't need to be Good."
+description: 'Original English text of Paul Buchheit''s essay "If your product is Great, it doesn''t need to be Good."'
 ---
 
 # If your product is Great, it doesn't need to be Good.

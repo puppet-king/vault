@@ -5,7 +5,7 @@ category: 译文
 tags:
   - TimFerriss
   - English
-description: Original English text of Tim Ferriss's essay Fear-Setting: The Most Valuable Exercise I Do Every Month.
+description: "Original English text of Tim Ferriss's essay Fear-Setting: The Most Valuable Exercise I Do Every Month."
 ---
 
 # Fear-Setting: The Most Valuable Exercise I Do Every Month
