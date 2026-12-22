@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '创业唯一重要的事（PMF）', link: '/translations/the-only-thing-that-matters/' },
           { text: '我写了《超级学习》：因为 AI，我会改写这些内容', link: '/translations/ultralearning-ai/' },
           { text: 'CSS Flexbox 交互式指南', link: '/translations/interactive-guide-to-flexbox/' },
           { text: '如何取得非凡成功', link: '/translations/how-to-be-successful/' },
