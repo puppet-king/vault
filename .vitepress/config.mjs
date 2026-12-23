@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '如何挑选一份真正适合你的职业', link: '/translations/picking-career/' },
           { text: '创业唯一重要的事（PMF）', link: '/translations/the-only-thing-that-matters/' },
           { text: '我写了《超级学习》：因为 AI，我会改写这些内容', link: '/translations/ultralearning-ai/' },
           { text: 'CSS Flexbox 交互式指南', link: '/translations/interactive-guide-to-flexbox/' },
