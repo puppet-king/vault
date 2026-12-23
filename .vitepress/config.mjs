@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '显而易见的设计永远会赢', link: '/translations/obvious-always-wins/' },
           { text: '地位即服务（StaaS）', link: '/translations/status-as-a-service/' },
           { text: '如何挑选一份真正适合你的职业', link: '/translations/picking-career/' },
           { text: '创业唯一重要的事（PMF）', link: '/translations/the-only-thing-that-matters/' },
