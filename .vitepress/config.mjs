@@ -211,6 +211,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '创意迷宫（The Idea Maze）', link: '/translations/the-idea-maze/' },
           { text: '你为什么应该写作', link: '/translations/why-you-should-write/' },
           { text: '为什么你现在就该开始写博客', link: '/translations/why-have-a-blog/' },
           { text: '显而易见的设计永远会赢', link: '/translations/obvious-always-wins/' },
