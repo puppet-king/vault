@@ -20,8 +20,8 @@ const SITE_URL = process.env.SITE_URL || 'https://example.com';
 const BAIDU_VERIFICATION = process.env.BAIDU_SITE_VERIFICATION || '';
 const ICP_NUMBER = process.env.ICP_NUMBER || '';
 const QINIU_DOMAIN = (process.env.QINIU_DOMAIN || '').replace(/\/+$/, '');
-const SITE_TITLE = 'puppet4105的知识库';
-const SITE_DESC = '个人知识库与博客，记录思考、技术随笔、外文精译与独立开发作品。';
+const SITE_TITLE = '导哥的知识库';
+const SITE_DESC = '导哥的个人知识库。聊 AI、拆技术、精译海外经典长文，也记录独立开发与思考。不贩卖焦虑，只把事讲明白。';
 
 async function generateMetaFiles(outDir) {
   const posts = await createContentLoader(['posts/**/*.md', 'translations/**/index.md'], {
@@ -125,7 +125,7 @@ generateMetaFiles(path.resolve('public')).catch(() => {});
 export default defineConfig({
   lang: 'zh-CN',
   title: SITE_TITLE,
-  description: '个人博客 · 随笔与译文',
+  description: '导哥的个人知识库 · AI、技术随笔与海外经典长文精译',
   srcExclude: ['README.md', 'README-zh.md', '.agent/**', '.agents/**', 'drafts/**'],
   lastUpdated: true,
   head: [
@@ -361,7 +361,7 @@ export default defineConfig({
       label: '目录'
     },
     footer: {
-      copyright: `©2026 puppet4105${ICP_NUMBER ? ` &nbsp;<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">${ICP_NUMBER}</a>` : ''}`
+      copyright: `©2026 导哥${ICP_NUMBER ? ` &nbsp;<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">${ICP_NUMBER}</a>` : ''}`
     }
   },
   async buildEnd(siteConfig) {

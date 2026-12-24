@@ -140,8 +140,8 @@ onBeforeUnmount(() => {
 <div class="vp-site-hero-header">
   <img src="/avatar.webp" alt="导哥头像" class="vp-site-hero-avatar" />
   <div class="vp-site-hero-meta">
-    <h1>puppet4105的知识库</h1>
-    <p>记录思考、技术随笔与外文精译。</p>
+    <h1>导哥的知识库</h1>
+    <p>聊 AI、拆技术、精译海外经典长文，也记录独立开发与思考。不贩卖焦虑，只把事讲明白。</p>
   </div>
 </div>
 
