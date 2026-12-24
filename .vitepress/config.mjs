@@ -200,6 +200,7 @@ export default defineConfig({
       {
         text: '随笔',
         items: [
+          { text: '从 AlphaGo 到机械臂：AI 用十年，终于走到了屏幕边缘', link: '/posts/ai-from-digital-to-physical/' },
           { text: '搜索这件事，是怎么学会读心术的', link: '/posts/evolution-of-search/' },
           { text: '文件命名指南', link: '/posts/file-naming-guide/' },
           { text: '我认为养成好习惯的一种方式', link: '/posts/joyful-learning/' },
