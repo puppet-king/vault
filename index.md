@@ -137,9 +137,13 @@ onBeforeUnmount(() => {
 })
 </script>
 
-# puppet4105的知识库
-
-记录思考、技术随笔与外文精译。
+<div class="vp-site-hero-header">
+  <img src="/avatar.webp" alt="导哥头像" class="vp-site-hero-avatar" />
+  <div class="vp-site-hero-meta">
+    <h1>puppet4105的知识库</h1>
+    <p>记录思考、技术随笔与外文精译。</p>
+  </div>
+</div>
 
 <div v-if="allTags.length" style="position: relative; margin: 1.25rem 0;">
   <!-- 隐藏的测量层：始终完整渲染以精确计算前 2 行可容纳的标签数 -->

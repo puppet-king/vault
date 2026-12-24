@@ -129,8 +129,9 @@ export default defineConfig({
   srcExclude: ['README.md', 'README-zh.md', '.agent/**', '.agents/**', 'drafts/**'],
   lastUpdated: true,
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
     ['link', { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
+    ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
     ...(BAIDU_VERIFICATION ? [['meta', { name: 'baidu-site-verification', content: BAIDU_VERIFICATION }]] : [])
   ],
   sitemap: {
@@ -192,7 +193,7 @@ export default defineConfig({
     }
   },
   themeConfig: {
-    logo: '/favicon.svg',
+    logo: '/avatar.webp',
     audioBaseUrl: QINIU_DOMAIN ? `${QINIU_DOMAIN}/vault/audio` : '',
     audioDurations,
     nav: [

@@ -3,6 +3,39 @@ body[style*="overflow: hidden"] {
   padding-right: var(--vp-scrollbar-width, 0px) !important;
 }
 
+/* 站点导航栏头像与首页/关于页头像 */
+.VPNavBarTitle .logo {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.vp-site-hero-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.vp-site-hero-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--vp-c-divider);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.vp-site-hero-meta h1 {
+  margin: 0 !important;
+  line-height: 1.25;
+}
+
+.vp-site-hero-meta p {
+  margin: 0.35rem 0 0 !important;
+  color: var(--vp-c-text-2);
+}
+
 body[style*="overflow: hidden"] .VPNav {
   padding-right: var(--vp-scrollbar-width, 0px) !important;
 }
