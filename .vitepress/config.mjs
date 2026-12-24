@@ -211,6 +211,8 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '你为什么应该写作', link: '/translations/why-you-should-write/' },
+          { text: '为什么你现在就该开始写博客', link: '/translations/why-have-a-blog/' },
           { text: '显而易见的设计永远会赢', link: '/translations/obvious-always-wins/' },
           { text: '地位即服务（StaaS）', link: '/translations/status-as-a-service/' },
           { text: '如何挑选一份真正适合你的职业', link: '/translations/picking-career/' },
