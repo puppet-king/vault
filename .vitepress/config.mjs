@@ -213,6 +213,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '我人生中所有顺遂的事，都遵循同一套设计过程', link: '/translations/unfolding/' },
           { text: '创意迷宫（The Idea Maze）', link: '/translations/the-idea-maze/' },
           { text: '你为什么应该写作', link: '/translations/why-you-should-write/' },
           { text: '为什么你现在就该开始写博客', link: '/translations/why-have-a-blog/' },
