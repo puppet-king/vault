@@ -214,7 +214,7 @@ export default defineConfig({
         text: '译文',
         items: [
           { text: '当我们争论“理性”时，我们到底在争什么？', link: '/translations/arguing-about-rationality/' },
-          { text: '没有捷径，就是使劲想', link: '/translations/thinkrealhard/' },
+          { text: '费曼算法：高手没有秘籍，只有拼命思考', link: '/translations/thinkrealhard/' },
           { text: '伟大的互联网游戏（The Great Online Game）', link: '/translations/the-great-online-game/' },
           { text: '卡片笔记写作法实战指南', link: '/translations/smart-notes/' },
           { text: '自我对话与自我破坏', link: '/translations/self-talk-and-self-sabotage/' },
