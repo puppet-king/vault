@@ -213,6 +213,9 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '卡片笔记写作法实战指南', link: '/translations/smart-notes/' },
+          { text: '自我对话与自我破坏', link: '/translations/self-talk-and-self-sabotage/' },
+          { text: '什么是信号传递（Signaling）', link: '/translations/what-is-signaling/' },
           { text: '我人生中所有顺遂的事，都遵循同一套设计过程', link: '/translations/unfolding/' },
           { text: '创意迷宫（The Idea Maze）', link: '/translations/the-idea-maze/' },
           { text: '你为什么应该写作', link: '/translations/why-you-should-write/' },
