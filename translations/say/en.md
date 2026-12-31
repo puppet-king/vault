@@ -7,7 +7,7 @@ description: "Original English text of Paul Graham's essay 'What You Can't Say' 
 
 > [返回中文译版](./index.md) · Source: [https://paulgraham.com/say.html](https://paulgraham.com/say.html) · Author: Paul Graham (January 2004)
 
-![What You Can't Say Infographic](/images/say/say.webp)
+![What You Can't Say](/images/say/cover.webp)
 
 Have you ever seen an old photo of yourself and been embarrassed at the way you looked? *Did we actually dress like that?* We did. And we had no idea how silly we looked. It's the nature of fashion to be invisible, in the same way the movement of the earth is invisible to all of us riding on it.
 
