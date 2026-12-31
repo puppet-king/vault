@@ -281,5 +281,5 @@ class D
 
 - Jack Kinsella 写的《[改良版 Janki 编程学习法（Janki Method Refined）](https://www.jackkinsella.ie/articles/janki-method-refined)》非常精彩，讲的是类似的思路，而且比我这篇写得还要深入透彻。
 - 你还可以用 Anki 来学习[其他各种领域的知识](https://quantifiedself.com/blog/spaced-repetition-and-learning/)。
-- Michael Nielsen 的《[增强长期记忆（Augmenting Long-term Memory）](https://augmentingcognition.com/ltm.html)》是一篇神作，探讨了如何用 Anki 掌握任何学科。
+- Michael Nielsen 的《[增强长期记忆（Augmenting Long-term Memory）](/translations/ltm/)》是一篇神作，探讨了如何用 Anki 掌握任何学科。
 - 《连线》杂志（Wired）对 [Piotr Wozniak 的深度专访](https://www.wired.com/2008/04/ff-wozniak/)，讲述了一个把间隔重复推向人类极限的传奇故事。
