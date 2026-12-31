@@ -213,6 +213,7 @@ export default defineConfig({
       {
         text: '译文',
         items: [
+          { text: '正则表达式匹配本可以既简单又飞快', link: '/translations/regexp1/' },
           { text: '增强长期记忆（Augmenting Long-term Memory）', link: '/translations/ltm/' },
           { text: '当我们争论“理性”时，我们到底在争什么？', link: '/translations/arguing-about-rationality/' },
           { text: '费曼算法：高手没有秘籍，只有拼命思考', link: '/translations/thinkrealhard/' },
